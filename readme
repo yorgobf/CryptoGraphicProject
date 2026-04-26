@@ -1,0 +1,67 @@
+# S-AES CBC Cryptography Project
+
+## 📌 Overview
+
+This project implements the Simplified AES (S-AES) algorithm combined with CBC (Cipher Block Chaining) mode in Python.
+
+It also demonstrates a brute force attack to recover the encryption key.
+
+---
+
+## ⚙️ Features
+
+* S-AES encryption and decryption (from scratch)
+* CBC mode implementation
+* PKCS#7 padding
+* Brute force cryptanalysis
+* GF(2⁴) arithmetic implementation
+
+---
+
+## 📂 Project Structure
+
+* `saes_cipher.py` → S-AES core functions
+* `saes_mode.py` → CBC mode implementation
+* `saes_gf.py` → Finite field arithmetic
+* `saes_cryptanalysis.py` → brute force attack
+* `saes_test.py` → main test file
+
+---
+
+## ▶️ How to Run
+
+Run the test file:
+
+```bash
+python saes_test.py
+```
+
+---
+
+## 🔐 Example
+
+* Input: `CRYPTOGRAPHY`
+* Output: Encrypted ciphertext blocks
+* Decryption recovers original message
+
+---
+
+## 💥 Attack
+
+The brute force attack tests all possible 16-bit keys (65536 keys) to recover the correct key.
+
+---
+
+## ⚠️ Note
+
+This implementation is for educational purposes only. S-AES is not secure for real-world use due to its small key size.
+
+---
+
+
+
+---
+
+## 📚 References
+
+* Cryptography and Network Security – William Stallings
